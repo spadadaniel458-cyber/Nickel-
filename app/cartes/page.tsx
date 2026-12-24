@@ -1,0 +1,2 @@
+import Link from 'next/link';import {cards} from '@/lib/data';import {Visual} from '@/components/Shell';
+export default function Cartes(){return <section className="wrap page"><label>COLLECTION 01 — 04</label><h1>Choisissez votre<br/><em>style de carte.</em></h1><p className="intro">Visuels fictifs destinés à illustrer le fonctionnement du prototype.</p><div className="grid">{cards.map(c=><Link className="card" href={'/cartes/'+c.slug} key={c.slug}><Visual color={c.color}/><h3>{c.name}</h3><p>{c.subtitle}</p><small>VOIR LE MODÈLE ↗</small></Link>)}</div></section>}
